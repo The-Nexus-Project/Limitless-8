@@ -1,3 +1,83 @@
+<h1>v1.81.0</h1>
+
+> ### 🍀 Lots of new mods, quality-of-life, changes, fixes & more! <br />
+
+**Always do a fresh install when updating the pack between versions to avoid issues!** <br />
+**Remember to always backup your world(s) before updating!**
+
+
+### **Added**
+- [Animal Pens Expansion (Naturalist)](https://www.curseforge.com/minecraft/mc-mods/animal-pens-expansion-naturalist)
+- [Apothic Amendments - Enchanting](https://www.curseforge.com/minecraft/mc-mods/apothic-amendments-enchanting)
+- [Apothic Attributes Categories](https://www.curseforge.com/minecraft/mc-mods/apothic-attributes-categories)
+- [Iris Additions](https://www.curseforge.com/minecraft/mc-mods/iris-additions)
+- [Lootr More Compat](https://www.curseforge.com/minecraft/mc-mods/lootr-more-compat)
+- [OpenGL Error Suppressor](https://www.curseforge.com/minecraft/mc-mods/opengl-error-suppressor)
+- [Unrestricted](https://www.curseforge.com/minecraft/mc-mods/unrestricted) <br />
+  (Replacement for: [@No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports).)
+
+
+### **Removed**
+- [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports) <br />
+  (Reason: Removed from CurseForge due to a "Minecraft Usage Guidelines" takedown request from Mojang.) <br />
+  (Takedown request from Mojang.)
+- [Shut Up GL Error](https://www.curseforge.com/minecraft/mc-mods/shut-up-gl-error) (+ Lib dep [JamLib](https://www.curseforge.com/minecraft/mc-mods/jamlib).) <br />
+  (Reason: Replaced by: [OpenGL Error Suppressor](https://www.curseforge.com/minecraft/mc-mods/opengl-error-suppressor).)
+- [Twilight Lootr](https://www.curseforge.com/minecraft/mc-mods/twilight-lootr) <br />
+  (Reason: Replaced by: [Lootr More Compat](https://www.curseforge.com/minecraft/mc-mods/lootr-more-compat).)
+
+
+### **Notable Changes**
+- Added [@Apotheosis](https://www.curseforge.com/minecraft/mc-mods/apotheosis) Enchanting stats to Skull Candles, Soul Skull Candles, Skull Piles from [@Amendments](https://www.curseforge.com/minecraft/mc-mods/amendments).
+- Improved the "responsiveness" of the game window somewhat during boot or world load.
+- Blacklisted a few invalid items that were available in loot bundles.
+- Mobs from [@Naturalist](https://www.curseforge.com/minecraft/mc-mods/naturalist) are now supported in [@Animal Pens](https://www.curseforge.com/minecraft/mc-mods/animal-pens).
+- The [@Apothic Attributes](https://www.curseforge.com/minecraft/mc-mods/apothic-attributes) menu now has categories.
+- Filtered out some redundant and spammy log messages.
+- Disabled mushroom spreading from [@Synergy](https://www.curseforge.com/minecraft/mc-mods/synergy).
+- Added some quality-of-life features for [@Iris](https://www.curseforge.com/minecraft/mc-mods/irisshaders).
+- Extended [@Lootr](https://www.curseforge.com/minecraft/mc-mods/lootr) support for a lot of mods.
+- (!) Many changes not noted are included within mod updates.
+
+
+### **Notable Fixes**
+- Hopefully fixed a "Exception ticking world" crash related to [@Ender IO](https://www.curseforge.com/minecraft/mc-mods/ender-io)'s capacitor banks.
+- Fixed a few missing recipes, specifically some [@Mystical Agriculture](<https://www.curseforge.com/minecraft/mc-mods/mystical-agriculture>) seed recipes.
+- Fixed mushrooms from [@Synergy](https://www.curseforge.com/minecraft/mc-mods/synergy) spreading uncontrollably.
+- Lots of important fixes related to [@The Bumblezone](https://www.curseforge.com/minecraft/mc-mods/the-bumblezone-forge).
+- (!) Fixes not noted are included within mod updates.
+
+
+### **Quests**
+- No changes.
+
+
+### **Updated**
+- Updated NeoForge from version 21.1.265 to 21.1.268.
+- (!) All mods that could be updated have been updated.
+
+
+### **Notes**
+- There will be a missing mods warning when entering existing singleplayer worlds this update. <br />
+  (This is normal. Four mods removed).
+
+
+### **Current NeoForge Version**
+- 21.1.268
+
+
+### **Reporting Issues**
+- Report any issues you might find in our [Discord](https://discord.gg/gwzpyQb) under #support, or on our [Issue Tracker](https://github.com/The-Nexus-Project/Limitless-8/issues) !
+
+
+
+---------------
+
+
+[![Use code: TNP @ checkout & get 25% off any game servers on your first month!](https://www.bisecthosting.com/partners/custom-banners/28b3a483-9e0f-4145-b4c2-1a1c62aa58f2.webp 'Use code: TNP @ checkout & get 25% off any game servers on your first month!')](https://www.bisecthosting.com/tnp?r=GitHub)
+
+---------------
+
 <h1>v1.80.0</h1>
 
 > ### 🚂 Loconautics, QoL, changes, fixes & more! <br />
