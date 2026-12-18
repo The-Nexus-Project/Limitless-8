@@ -1,3 +1,65 @@
+<h1>v1.82.0</h1>
+
+> ### 🔮 Thaumaturge, Environmental Tech! Some changes, fixes & more. <br />
+
+**Always do a fresh install when updating the pack between versions to avoid issues!** <br />
+**Remember to always backup your world(s) before updating!**
+
+
+### **Added**
+- [Environmental Tech](https://www.curseforge.com/minecraft/mc-mods/environmental-tech)
+- [Thaumaturge](https://www.curseforge.com/minecraft/mc-mods/thaumaturge)
+- [Applied Thaumaturge](https://www.curseforge.com/minecraft/mc-mods/applied-thaumaturge)
+
+
+### **Removed**
+- [Advanced Chimneys](https://legacy.curseforge.com/minecraft/mc-mods/advanced-chimneys) <br />
+  (Reason: Various performance related issues and some annoyances.)
+
+
+### **Notable Changes**
+- Disabled the console message "Saving sub-levels for level" from [@Sable](https://www.curseforge.com/minecraft/mc-mods/sable).
+- Restored the intended vanilla swimming functionality.
+- Improved the loading speed of [@Collapsible Groups](https://www.curseforge.com/minecraft/mc-mods/collapsible-groups).
+- Improved performance & memory usage a little bit.
+- (!) Many changes not noted are included within mod updates.
+
+
+### **Notable Fixes**
+- Swimming functionality not behaving like vanilla is now fixed.
+- Bone Meal functionality sometimes not working is now fixed.
+- (!) Fixes not noted are included within mod updates.
+
+
+### **Quests**
+- No changes.
+
+
+### **Updated**
+- (!) All mods that could be updated have been updated.
+
+
+### **Notes**
+- There will be a missing mods warning when entering existing singleplayer worlds this update. <br />
+  (This is normal. One mod removed).
+
+
+### **Current NeoForge Version**
+- 21.1.268
+
+
+### **Reporting Issues**
+- Report any issues you might find in our [Discord](https://discord.gg/gwzpyQb) under #support, or on our [Issue Tracker](https://github.com/The-Nexus-Project/Limitless-8/issues) !
+
+
+
+---------------
+
+
+[![Use code: TNP @ checkout & get 25% off any game servers on your first month!](https://www.bisecthosting.com/partners/custom-banners/28b3a483-9e0f-4145-b4c2-1a1c62aa58f2.webp 'Use code: TNP @ checkout & get 25% off any game servers on your first month!')](https://www.bisecthosting.com/tnp?r=GitHub)
+
+---------------
+
 <h1>v1.81.0</h1>
 
 > ### 🍀 Lots of new mods, quality-of-life, changes, fixes & more! <br />
